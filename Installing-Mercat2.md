@@ -1,6 +1,6 @@
  ## Getting started
 
-There are two different ways of installing MerCat2: Bioconda Installer and Source Installer
+There are two different ways of installing mercat2: Bioconda Installer and Source Installer
 
 > [!NOTE]
 > Installing Conda should be done first before running any of these options on the terminal, download  [Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html) to install the latest version to your device
