@@ -14,3 +14,11 @@
 [![Downloads weekly](https://static.pepy.tech/badge/mercat2/week)](https://pepy.tech/project/mercat2)
 
 ![GitHub Logo](https://github.com/raw-lab/mercat2/blob/master/MerCat2.jpg)
+
+
+|[Installing Mercat2](https://github.com/raw-lab/mercat2/wiki/Installing-Mercat2#getting-started) | [Running Mercat2](https://github.com/raw-lab/mercat2/wiki/Running-Mercat2#dependencies)| [Using Mercat2](https://github.com/raw-lab/mercat2/wiki/Options-for-using-mercat2#usage)| [Output Files](https://github.com/raw-lab/mercat2/wiki/Outputs#output-folders)| [Citing Mercat2](https://github.com/raw-lab/mercat2/wiki/Citations-and-Copywrite#citing-mercat) |
+|-----------|--------|--------|------|-----|
+
+
+ 
+ 
