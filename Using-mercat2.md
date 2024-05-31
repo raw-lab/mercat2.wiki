@@ -35,7 +35,7 @@ Mercat2 assumes the input file format based on the extension provided
 
 - It also accepts gzipped versions of these filetypes with the added '.gz' suffix
 
-### Usage examples
+## Usage examples
 
 These are different ways MerCat2 can be implemented, running on samples based the following
 
