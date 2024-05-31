@@ -1,4 +1,4 @@
- ## Installing MerCat2
+ ## Getting started
 
 There are two different ways of installing MerCat2: Bioconda Installer and Source Installer
 
