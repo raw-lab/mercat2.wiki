@@ -1,0 +1,1 @@
+[Citing Mercat2](https://github.com/raw-lab/mercat2/wiki/Citations-and-Copywrite#citing-mercat)
