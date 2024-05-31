@@ -1,4 +1,4 @@
-## Outputs
+## Output Folders 
 
 Results are stored in the output folder (default 'mercat_results' of the current working directory)
   - The 'report' folder contains an html report with interactive plotly figures
